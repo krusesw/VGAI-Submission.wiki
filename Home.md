@@ -10,5 +10,5 @@ https://drive.google.com/file/d/1BX4JfNwz033ljsRm3scTP8VCZjiZBn8r/view?usp=shari
 ## How to run
 1. Download and unzip the folder from Downloads
 2. Run .exe at VGAI Update\WindowsNoEditor\BlueprintRefactor.exe
-3. When popups occur for MindMaker and Unreal Engine 4, click allow
+3. When popups occur for MindMaker and Unreal Engine 4, click allow\
 Enjoy!
