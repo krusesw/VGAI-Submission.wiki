@@ -5,4 +5,10 @@ VGAI is bringing artificial intelligence to video games to create unique experie
 We created a FPS game demo called "The House in the Hill", including two reinforcement learning algorithms: one for handling aiming and fire and another handles combat movement. You can switch which algorithm to use on the options menu in game.
 
 ## Downloads
-https://drive.google.com/file/d/1Jaug3lqHQuSKcbAeNHjTRNWKF4yWUDZx/view
+https://drive.google.com/file/d/1BX4JfNwz033ljsRm3scTP8VCZjiZBn8r/view?usp=sharing
+
+## How to run
+1. Download and unzip the folder from Downloads
+2. Run .exe at VGAI Update\WindowsNoEditor\BlueprintRefactor.exe
+3. When popups occur for MindMaker and Unreal Engine 4, click allow
+Enjoy!
