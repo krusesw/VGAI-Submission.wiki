@@ -7,6 +7,12 @@ We created a FPS game demo called "The House in the Hill", including two reinfor
 ## Downloads
 https://drive.google.com/file/d/1BX4JfNwz033ljsRm3scTP8VCZjiZBn8r/view?usp=sharing
 
+## Demo Video
+https://www.youtube.com/watch?v=tm0aCItIDzw
+
+## Presentation Video
+https://www.youtube.com/watch?v=ubQlor4qkng
+
 ## How to run
 1. Download and unzip the folder from Downloads
 2. Run .exe at VGAI Update\WindowsNoEditor\BlueprintRefactor.exe
