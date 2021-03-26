@@ -4,7 +4,7 @@ VGAI is bringing artificial intelligence to video games to create unique experie
 ## Features
 We created a FPS game demo called "The House in the Hill", including two reinforcement learning algorithms: one for handling aiming and fire and another handles combat movement. You can switch which algorithm to use on the options menu in game.
 
-##Poster
+## Poster
 https://github.com/krusesw/VGAI-Submission/blob/main/VGAI%20Poster.png
 
 ## Demo Video
