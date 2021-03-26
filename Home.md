@@ -13,7 +13,7 @@ https://www.youtube.com/watch?v=tm0aCItIDzw
 ## Presentation Video
 https://www.youtube.com/watch?v=ubQlor4qkng
 
-##Presentation Slides
+## Presentation Slides
 https://github.com/krusesw/VGAI-Submission/blob/main/VGAI%20Presentation.pdf
 
 ## Downloads
